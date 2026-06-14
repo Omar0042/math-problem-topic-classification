@@ -1,0 +1,17 @@
+# Core ML
+torch>=2.2.0
+transformers>=4.37.0      # >=4.37 required for Qwen2.5 models
+datasets
+peft                      # LoRA / parameter-efficient fine-tuning
+accelerate
+bitsandbytes              # 4-bit quantization (GPU; used by the Qwen notebook)
+
+# Data / metrics / plotting
+scikit-learn
+pandas
+numpy
+scipy
+matplotlib
+
+# LaTeX -> text cleaning
+pylatexenc

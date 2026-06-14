@@ -1,0 +1,37 @@
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Secrets
+.env
+
+# Competition data — owned by the Kaggle host, not redistributable
+/data/*
+!/data/README.md
+
+# Trained model weights, checkpoints, and large artifacts
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.onnx
+*.gguf
+*.zip
+/results_qwen_math_7b/
+/results_qwen_math_7b_ensemble/
+results/
+model_backup/
